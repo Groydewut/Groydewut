@@ -30,8 +30,6 @@
 
 - ⏱️ [Go Timer](https://github.com/Groydewut/MyTimer) — Desktop countdown timer built with Go, Wails and Svelte. Includes pause, resume, presets, notifications and light/dark themes.
 
-- 🧮 [Calculator](https://github.com/Groydewut/Calculator) — Desktop calculator built with Go and Wails. Supports arithmetic operations, error handling and persistent calculation history using JSON.
-
 ### 🔹 CLI Tools
 
 - 🔐 [Passgen](https://github.com/Groydewut/passgen) — Command-line password generator written in Go. Uses cryptographically secure randomness (`crypto/rand`) and supports three password complexity levels.
