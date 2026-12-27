@@ -1,5 +1,5 @@
 
-# Hi there, I'm Трофим 👋
+# Hi there, I'm Trofim 👋
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Groydewut&color=blueviolet)
 
